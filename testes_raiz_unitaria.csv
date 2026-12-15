@@ -1,0 +1,4 @@
+serie,n,ADF_estat,ADF_p,KPSS_estat,KPSS_p
+ipca,264,-9.093,0.0,0.092,0.1
+ipca_comerc,264,-3.579,0.006,0.092,0.1
+dlnE,264,-11.483,0.0,0.537,0.033
