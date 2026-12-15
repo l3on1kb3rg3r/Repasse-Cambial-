@@ -1,0 +1,13 @@
+modelo,teste,estatistica,p_valor
+K=0,Ljung-Box(6),126.6792,0.0
+K=0,Ljung-Box(12),162.679,0.0
+K=0,Ljung-Box(24),192.0575,0.0
+K=0,Breusch-Pagan,9.1938,0.0268
+K=0,Jarque-Bera,76.3566,0.0
+K=0,CUSUM,1.0341,0.2352
+K=7,Ljung-Box(6),124.1144,0.0
+K=7,Ljung-Box(12),137.7532,0.0
+K=7,Ljung-Box(24),169.5923,0.0
+K=7,Breusch-Pagan,25.9571,0.0752
+K=7,Jarque-Bera,16.705,0.0002
+K=7,CUSUM,1.012,0.2574
